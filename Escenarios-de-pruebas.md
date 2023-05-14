@@ -1,10 +1,10 @@
 # Escenarios de pruebas
 |Funcionalidad   |Escenario   |
 |---|---|
-|Editar post|E1|
-|Editar post|E2|
-|Editar post|E3|
-|Editar post|E4|
+| Editar post   | Editar correctamente una nueva publicación<br>1. Autenticación en ghost como administrador.<br>2.Listar los post creados.<br>3.Crear una nuevo post.<br>4.Verificar la creacion del post.<br>5. El usario modifica el nuevo post.<br>6.Se verficia la modificacion del post                                                                 |
+| Editar post   | Editar correctamente una publicación existente<br>1. Autenticación en ghost como administrador.<br>2.Listar los post creados.<br>3. Se modifica una publicacion existente<br>4.Se verficia la modificacion del post                                                                                                                         |
+| Editar post   | Cancelar la edición de una publicación<br>1. Autenticación en ghost como administrador.<br>2.Listar los post creados.<br>3. Se modifica un post sin guardar los cambios<br>4.Se verifica el post                                                                                                                                            |
+| Editar post   | Editar una publicación más de una vez<br>1. Autenticación en ghost como administrador.<br>2.Listar los post creados.<br>3.Se modifica un post<br>4.Se verfica la modificacion del post<br>5.Se vuelve a modificar el post.<br>6. Se verifica la segunda modificacion del post                                                               |
 |Editar página|Editar el título de una página creada:<br>1. Autenticación en ghost como administrador.<br>2. Listar las páginas creadas.<br>3. Crear una nueva página.<br>4. Verificar la correcta creación de la página.<br>5. Editar el título de la página creada.<br>6. Verificar que se hayan guardado los cambios correctamente.|
 |Editar página|Editar la descripción de una página creada:<br>1. Autenticación en ghost como administrador.<br>2. Listar las páginas creadas.<br>3. Crear una nueva página.<br>4. Verificar la correcta creación de la página.<br>5. Editar la descripción de la página creada.<br>6. Verificar que se hayan guardado los cambios correctamente.|
 |Editar página|Editar la url de una página creada:<br>1. Autenticación en ghost como administrador.<br>2. Listar las páginas creadas.<br>3. Crear una nueva página.<br>4. Verificar la correcta creación de la página.<br>5. Editar la url de la página creada.<br>6. Verificar que se hayan guardado los cambios correctamente.|
