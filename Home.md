@@ -6,5 +6,5 @@
 ### [Escenarios de pruebas](Escenarios-de-pruebas)
 ### [Registro de incidencias](registro-de-incidencias)
 ## Entrega Semana 7
-### [Registro de incidencias](registro-de-incidencias)
+### [Registro de incidencias](Registro-de-incidencias-semana-7)
 ### [Estrategias de generación de datos](estrategias-generacion-datos)
