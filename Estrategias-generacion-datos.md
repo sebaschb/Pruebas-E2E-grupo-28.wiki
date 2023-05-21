@@ -19,3 +19,5 @@ En resumen, tanto en Cypress como en Kraken se emplearon archivos de configuraci
 Esta estrategia consiste en generar datos aleatorios en tiempo real para las pruebas, los cuales se utilizan durante la ejecución de los tests. Estos datos se generan sin un criterio específico, lo que significa que en algunos casos los datos generados pueden ser inválidos y hacer que la prueba falle. En tales situaciones, se registra el error en el registro de incidencias.
 
 En las herramientas de pruebas Cypress y Kraken, se utilizó la librería Faker para generar los datos. Para esta estrategia, se generó una cadena de texto aleatoria sin especificar ningún parámetro para su generación, asegurando que fuera completamente aleatoria.
+
+En resumen, tanto para Cypress como para Kraken, la generación de datos aleatorios permite explorar diferentes combinaciones y escenarios que podrían no ser evidentes al utilizar datos estáticos o predefinidos. Esto ayuda a aumentar la cobertura de las pruebas y a descubrir posibles casos límite o situaciones inesperadas en el sistema bajo prueba.
