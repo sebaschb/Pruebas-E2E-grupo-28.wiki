@@ -14,3 +14,8 @@ En el caso de Kraken, se utilizó el archivo properties.json para configurar la 
 Desde cada feature en Kraken, se realizó la llamada a los datos necesarios mediante la configuración del archivo properties.json. Estos datos son luego utilizados en los steps de la prueba, permitiendo acceder y utilizar la información específica del feature en ejecución. Esto facilita la automatización de las pruebas al tener acceso a los datos necesarios de manera centralizada.
 
 En resumen, tanto en Cypress como en Kraken se emplearon archivos de configuración específicos para almacenar y acceder a los datos de prueba. Esta estrategia de pool de datos a-priori ofrece beneficios como la reutilización de datos, mayor flexibilidad y centralización de la información, lo que contribuye a la eficiencia y mantenibilidad de las pruebas automatizadas.
+
+# Escenario aleatorio
+Esta estrategia consiste en generar datos aleatorios en tiempo real para las pruebas, los cuales se utilizan durante la ejecución de los tests. Estos datos se generan sin un criterio específico, lo que significa que en algunos casos los datos generados pueden ser inválidos y hacer que la prueba falle. En tales situaciones, se registra el error en el registro de incidencias.
+
+En las herramientas de pruebas Cypress y Kraken, se utilizó la librería Faker para generar los datos. Para esta estrategia, se generó una cadena de texto aleatoria sin especificar ningún parámetro para su generación, asegurando que fuera completamente aleatoria.
