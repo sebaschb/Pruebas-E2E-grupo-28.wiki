@@ -21,3 +21,12 @@ Esta estrategia consiste en generar datos aleatorios en tiempo real para las pru
 En las herramientas de pruebas Cypress y Kraken, se utilizó la librería Faker para generar los datos. Para esta estrategia, se generó una cadena de texto aleatoria sin especificar ningún parámetro para su generación, asegurando que fuera completamente aleatoria.
 
 En resumen, tanto para Cypress como para Kraken, la generación de datos aleatorios permite explorar diferentes combinaciones y escenarios que podrían no ser evidentes al utilizar datos estáticos o predefinidos. Esto ayuda a aumentar la cobertura de las pruebas y a descubrir posibles casos límite o situaciones inesperadas en el sistema bajo prueba.
+
+# Pseudo Aleatorio
+A medida que se ejecuta la prueba, se generan los datos de forma aleatoria, con base en plantillas con funciones predefinidas o haciendo uso de librerías locales o servicios de generación en línea. En este caso se uso Faker.js.
+
+## Cypress
+En cypres se utilizo la generación de datos de titulo, nombre, parafo, color, etc.. basandose en el respectivo tipo de cado que se solicitaba en la interfaz de ghost, siendo así un dato aleatorio pero controlado por tipos. Se manejaron los datos desde las clases de steps.
+
+## Kraken
+Para kraken se realizo de la misma manera que en cypress sin embargo se trabajo directamente desde los feature.
