@@ -1,0 +1,16 @@
+# Pool de datos a-priori
+En el contexto de las pruebas automatizadas, una estrategia comúnmente utilizada es el uso de un pool de datos a-priori. Esta estrategia implica almacenar los datos necesarios para las pruebas en un archivo o configuración específica, de manera que puedan ser accedidos y utilizados durante la ejecución de los tests.
+
+En el caso de las herramientas de pruebas Cypress y Kraken, se aplicaron estrategias similares utilizando archivos de configuración específicos para almacenar los datos de prueba.
+
+## Cypress
+En Cypress, se utilizó el archivo cypress.config.json para organizar y almacenar los datos utilizados en los tests. Este archivo permite definir estructuras de datos que contienen información como usuarios, contraseñas, títulos, contenidos, etc., necesarios para las pruebas. Estos datos se agruparon en secciones para los diferentes elementos de interés, como post, page y tag.
+
+Dentro de los steps de los tests, se configuró la importación de los datos almacenados en el archivo cypress.config.json al inicio de cada step correspondiente. De esta manera, los datos pueden ser fácilmente accedidos y utilizados durante la ejecución de las pruebas, lo que proporciona flexibilidad y reutilización de datos en diferentes escenarios de prueba.
+
+## Kraken
+En el caso de Kraken, se utilizó el archivo properties.json para configurar la conexión con el feature correspondiente. Este archivo contiene la información necesaria para la ejecución de las pruebas, incluyendo datos como nombres de usuario, contraseñas, títulos, contenidos, etc.
+
+Desde cada feature en Kraken, se realizó la llamada a los datos necesarios mediante la configuración del archivo properties.json. Estos datos son luego utilizados en los steps de la prueba, permitiendo acceder y utilizar la información específica del feature en ejecución. Esto facilita la automatización de las pruebas al tener acceso a los datos necesarios de manera centralizada.
+
+En resumen, tanto en Cypress como en Kraken se emplearon archivos de configuración específicos para almacenar y acceder a los datos de prueba. Esta estrategia de pool de datos a-priori ofrece beneficios como la reutilización de datos, mayor flexibilidad y centralización de la información, lo que contribuye a la eficiencia y mantenibilidad de las pruebas automatizadas.
