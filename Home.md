@@ -8,3 +8,5 @@
 ## Entrega Semana 7
 ### [Registro de incidencias](Registro-de-incidencias-semana-7)
 ### [Estrategias de generación de datos](estrategias-generacion-datos)
+## Entrega Semana 8
+### [Retrospectiva DAKI](retrospectiva-daki)
